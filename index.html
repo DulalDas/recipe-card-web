@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recipe Clean Card: any recipe, no ads, scale servings, print</title>
+<meta name="description" content="Turn any recipe page into a clean, printable card with scalable servings and a cooking mode. No ads, no stories, no tracking. Runs in your browser.">
+<meta name="color-scheme" content="dark light">
+<link rel="stylesheet" href="assets/glass.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ffb84d'/%3E%3Ccircle cx='32' cy='34' r='16' fill='%23fff'/%3E%3C/svg%3E">
+</head><body><div class="blob"></div>
+<div class="wrap">
+<header class="hero noprint"><span class="badge">Free &middot; No ads &middot; No tracking</span>
+<h1>Recipe Clean Card</h1>
+<p class="sub">Skip the life story and the pop-ups. Get just the ingredients and steps, scale the servings, and print.</p></header>
+
+<section class="glass noprint" id="input">
+<h2>1. Get a recipe in</h2>
+<p style="color:var(--mute);line-height:1.6;margin-top:0"><b style="color:var(--ink)">Easiest:</b> drag this button to your bookmarks bar. On any recipe page, click it. <a class="bm" id="bm" href="#">Clean Card</a></p>
+<p style="color:var(--mute);line-height:1.6">Or copy the recipe text (or the page source) and paste it here. Browsers cannot fetch other websites directly, so a pasted link alone will not work.</p>
+<label for="paste">Paste recipe text, page source (HTML) or JSON-LD</label>
+<textarea id="paste" placeholder="Pancakes&#10;Serves 4&#10;Ingredients&#10;2 cups flour&#10;1 1/2 tsp baking powder&#10;Instructions&#10;Mix the dry ingredients.&#10;Add milk and whisk."></textarea>
+<p style="margin:14px 0 0"><button class="btn" id="make" type="button">Make my card</button> <button class="btn alt" id="sample" type="button">Try an example</button></p>
+<div id="msg" class="msg" hidden></div></section>
+
+<section class="glass card rc" id="card" hidden>
+<img class="hero" id="img" alt="" hidden referrerpolicy="no-referrer">
+<h2 class="title" id="title"></h2><div id="src" style="color:var(--mute);font-size:14px"></div>
+<div class="meta" id="meta"></div>
+<div class="scale noprint"><button id="minus" type="button" aria-label="Fewer servings">&minus;</button><b id="srv"></b><button id="plus" type="button" aria-label="More servings">+</button><button id="reset" type="button" style="width:auto;padding:0 14px;border-radius:19px;font-size:14px">Reset</button></div>
+<h3>Ingredients</h3><ul id="ing"></ul>
+<h3>Steps</h3><ol id="steps"></ol>
+<div id="notes"></div>
+<div class="row noprint" style="margin-top:22px"><button class="btn" id="print" type="button">Print</button><button class="btn alt" id="copy" type="button">Copy text</button><button class="btn alt" id="txt" type="button">Download .txt</button><button class="btn pink" id="cook" type="button">Cooking mode (screen stays on)</button></div>
+<div id="msg2" class="msg noprint" hidden></div>
+</section>
+<p class="privacy noprint"><span class="dot"></span> Runs in your browser. Nothing is uploaded or tracked. The recipe photo (if shown) loads from the original site.</p>
+</div>
+<footer class="credit">Created by <a href="https://www.facebook.com/share/1CJkZsQtna/" target="_blank" rel="noopener">Dulal Das</a> &middot; Free forever &middot; No libraries</footer>
+<script src="assets/recipe.js"></script><script src="assets/app.js"></script>
+</body></html>
