@@ -2,7 +2,7 @@
 
 Strip ads and life stories from recipe pages and keep a clean ingredient and steps card. Static site with a bookmarklet, no tracking.
 
-![Preview](docs/preview.png)
+![Preview](screenshots/preview.png)
 
 ## Use
 
